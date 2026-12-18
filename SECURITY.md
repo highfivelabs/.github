@@ -7,6 +7,10 @@ tab and choose **Report a vulnerability**. This opens a private report that
 only the maintainers can see. Please don't open a public issue or pull
 request for a vulnerability.
 
+If you can't use GitHub, email **security@highfivelabs.dev**. That address
+reaches the maintainers only. Please don't send vulnerability details to any
+other address.
+
 ## What is in scope
 
 * Code in High Five Labs repositories.
